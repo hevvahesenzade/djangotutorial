@@ -1,0 +1,7 @@
+<h2>{{ view.object|default:"add new blog"}}</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ forms.as_p }}
+    <button type="submit">save</button>
+</form>
+<a href="{% url 'polls:blog_list' %}">back</a>

@@ -1,0 +1,10 @@
+<h2>Blogs</h2>
+<a href="{% url 'polls:blog_create' %}">+ add new blog</a>
+<ul>
+    {% for b in blogs %}
+    <li>
+        <a href="{% url 'polls:blog_detail' b.pk %}">{{b.title }}</a>
+        <a href="{% url 'polls:blog_delete' b.pk %}">Delete</a>
+    </li>
+    {% endfor %}
+</ul>

@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+db.sqlite3
+venv/
+*.sqlite3
+*.log
+*.pot
+*.py[cod]
+*.swp
+.env
